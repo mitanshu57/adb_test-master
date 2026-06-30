@@ -1,0 +1,6 @@
+# Only the packages the API actually uses.
+# resolved automatically by pip.
+Django==3.0.5
+djangorestframework==3.12.2
+django-cors-headers==3.6.0
+pymongo==3.11.2
